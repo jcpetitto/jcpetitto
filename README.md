@@ -2,7 +2,7 @@
 *(formerly Tourtellotte)
 > Bioinformatician | Research Software Engineer | Open Science Advocate
 
-**Current Position:** Bioinformatician III in the Grunwald Lab @ RNA Therapeutics Institute, UMass Chan Medical School  
+**Most Recent Position:** Bioinformatician III in the Grunwald Lab @ RNA Therapeutics Institute, UMass Chan Medical School  
 **Focus:** Production-quality computational pipelines for image processing and analysis of single-molecule tracking experiments; multi-omic data integration
 
 ## Current Project(s)
